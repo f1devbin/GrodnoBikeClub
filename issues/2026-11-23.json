@@ -1,0 +1,79 @@
+{
+ "date": "2026-11-23T23:49:56.294189+03:00",
+ "intro": "Только хорошие новости: велоспорт Беларуси и жизнь Гродно. Без политики и происшествий.",
+ "outro": "🌿 Хорошего дня и попутного ветра!",
+ "weather": {
+  "temp": 1,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 2,
+  "tmin": 1
+ },
+ "rates": {
+  "fiat": [
+   "USD 3,00",
+   "EUR 3,29",
+   "100 RUB 3,66",
+   "10 PLN 7,38"
+  ],
+  "crypto": [
+   "BTC $61 177",
+   "ETH $1 723",
+   "SOL $72,83",
+   "GRAM $1,00"
+  ]
+ },
+ "holidays": [
+  "Международный день акварели",
+  "Джеоргуыба в Южной Осетии",
+  "День воинов Литвы",
+  "День Рудольфа Майстера в Словении",
+  "День благодарности труду в Японии",
+  "Праздник Девятнадцатого Дня месяца Каул",
+  "День начала противостояния Южной Осетии и Грузии"
+ ],
+ "items": [
+  {
+   "title": "Волковысские каратисты добились успеха на открытом областном первенстве «Grodno Open»",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVnl4Y3kwR085bTJyR0J5RHZ5Sk12eHNrWl9xMnRpTGtJM1BORFpJQzNhX0dkZTFQZjVXN3p4QmhLeEFGRWRicmtBa1J1dDR3N0VocUhIZUVhZXZnQzBiUnR4dmVuU3l5UTB4c2lxYlhDcm9HMTVXaDZZOEhJQ3B5bDJpWDVKaVFQNzgxR1Y3N3BCcWpFS0N5SGxtTHUwZXlGM3BUM2VhVlhfN01XWWlMRE05RGtWbFVlS3htTXVmMUZmOXVoQ0VoNQ?oc=5",
+   "source": "газета «Наш час"
+  },
+  {
+   "title": "Спортсмены-борцы Беларуси встретились на коврах Гродно",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeEFBQkVYWGV4VUtMMnZka05SWWxITHdDOHRORURnWVl5YWUyUEIwN1MxM2N2TmM1YjZKTlo2eWtkaTY0OG5xM3RLNkdMc0NMZEZkQnVGWXN6Q3RVRk1oNzE4UmcyRWlON1Bxc3ZvT3k5Y1dLQmpPdVpJdlZOUmlZd19va3BBRC1oV0Z0NEN1WkFkQTdzVEJ0cnFIeXhCdTdVdGlIUmpxXy1vdEsw?oc=5",
+   "source": "Гродно Плюс"
+  },
+  {
+   "title": "Гродненские гимнастки вернулись с чемпионата мира в Самарканде с 19 медалями",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGdQZjJHNzh4Rk9rN05SeHUyRzlEV2lTNkFMMnFxRS1iRmM5WXh2ZzRvbkw4SEo5Zk5sZVFWbFVEVVJnakdKNmEwVURGVEVEWkhPM2o4RTJnZmNiWWRmWUV5M2RyS0F2UHFkSGtmY0dFU1FoRjltMV8xbVRZYkZxUk1oeTFtZE5oZXEyR1JiRkQyVzh2VFpwVjBwM0VaOFVxRTJyUW5NZ2hKZm5HUWVtWHpPM3NHWmc1X2xENXdYeXlDTzhEX0JieW9n?oc=5",
+   "source": "Гродно Плюс"
+  },
+  {
+   "title": "Гродненские гимнастки завоевали золотые медали на чемпионате мира",
+   "summary": "Соревнования проходили с 20 по 22 ноября в узбекском Самарканде.",
+   "url": "https://grodnonews.by/news/sport/grodno_gimnastki_zoloto_samarkand.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "В ТЦ OldCity установили главную новогоднюю ель",
+   "summary": "Оформление этого года попало в мировые тренды.",
+   "url": "https://grodnonews.by/news/kultura/oldcity_novogodnyaya_el.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Спортплощадки с акцентом на село, бассейны и стадионы: какие объекты появились в Гродненской области в этом году",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdTU4SnZWWmhCQUsyVzZVQW0wMjljYWZUaFM4bGpMdVBrckJEaWlHREpCMnJYODFUZ0Yxbk1YeUE4SVluYlZNbmZKUnFJYWh2UXRaM2xFaW41Wk4wdE5GaUw4QjBDMVhGSElhaGYtRkxPc1IyLXdKNGlqblNLQURoZklzMGNTdWhHaUZoa3ZpdlRFT0phZmFIN190d1E3UVB1eEhvajl0SWRHYWxlQzg2Mjd0eF93bGh4VXczdXY5NlZ3NE9OdXNKdW1HRnAxUkFTZUNNMTJMWmlWaEl0?oc=5",
+   "source": "Новости Беларуси | БелТА"
+  },
+  {
+   "title": "В Ледовом дворце Гродно прогремит «РОК МЕТАЛ МЕССА»",
+   "summary": "",
+   "url": "https://grodnonews.by/news/kultura/rok_metal_messa_grodno.html",
+   "source": "grodnonews.by"
+  }
+ ]
+}
