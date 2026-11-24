@@ -1,0 +1,58 @@
+{
+ "date": "2026-11-24T22:53:35.278221+03:00",
+ "intro": "Всем привет! Ловите порцию отличных новостей из мира спорта и нашего любимого Гродно!",
+ "outro": "Отличного настроения и крутых велопокатушек!",
+ "weather": {
+  "temp": 1,
+  "desc": "морось",
+  "icon": "rain",
+  "tmax": 2,
+  "tmin": 1
+ },
+ "rates": {
+  "fiat": [
+   "USD 2,99",
+   "EUR 3,29",
+   "100 RUB 3,66",
+   "10 PLN 7,37"
+  ],
+  "crypto": [
+   "BTC $59 681",
+   "ETH $1 674",
+   "SOL $69,11",
+   "GRAM $0,95"
+  ]
+ },
+ "holidays": [
+  "День моржа в России",
+  "День друзей в США",
+  "Всемирный день сросшихся близнецов",
+  "Лои Кратонг в Таиланде"
+ ],
+ "items": [
+  {
+   "title": "Новые мотоциклы по цене байка",
+   "summary": "В России появились в продаже новые мотоциклы марки Минск 2026 года, чья стоимость сопоставима с хорошим горным велосипедом.",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CRzdkdUFwaEQ2Ti0zQVNkSlBKN3FUR0R3UFpibHFKZVJ2MnNJVS00eWZCYWRBODU1R0p5TGNsVmRnaElTTFpWNkwzV0dIRXZy0gFWQVVfeXFMT1NFQnp6bEJWaWtJY3NwRDQtV2RzTWhkSVU5Sl94N2pfbEhtaURMNFplQkxDWkhPTURNMVRkbnRtQlJzS3dzZEJ6blVvV2trVVlFMHNfaVE?oc=5",
+   "source": "Авто Юга.ру"
+  },
+  {
+   "title": "Кинотеатр на беговых дорожках",
+   "summary": "В Гродно заработал необычный кардиокинотеатр, где привычные кресла заменили на беговые дорожки для любителей активного образа жизни.",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHMtN2t4QlV5RWVUdFVaSjkxQmF2QllCYzJoTk1JYUh3U0ZiX1gxSndYWkk0X3NweDF4WkJ1aFNCU3ZxaTI1eDZGZ01jS2szbGx1LUtKNmhwbHE3RmxRZGdjUWNaMGRkMktidDBwX2RhTU9FMlFMQ2F5RHJ0UlJsNUdJNGJaX1dubXRwOV9XOXpfSXJGTEVFdi1wRms4V1p3aC1N?oc=5",
+   "source": "Onlíner"
+  },
+  {
+   "title": "Золото чемпионата мира",
+   "summary": "Талантливые гимнастки из Гродно показали блестящие результаты и завоевали золотые медали на престижном чемпионате мира.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ1JCLUVkOGZvX3dYNk5pd3NBR1ExM0pENDQwZFBTNzlDeDM2R3ZFdDVLN3FydkxsenhFNDVkMWRLRG5RVy05aVljRTZpdDJ6RkZ2Z2NlZ1RvNzhWOHd3eHZYOFNLSGhadkk1cG82U09aRGVjZldpeXYxLUo5c1dMZDF4dVpVUdIBiwFBVV95cUxNLVljWTZDVlRPM21YbTlQdGtudW1oYXVHdHBmWGxjTFkxVUNqUlc4UnE4ajVTcllnSWxwRlhrNFR2aXA4d3l4LUc1U3ZnR3pLcm13c05UVDkxb2VCNE0wa1N1a251YlRGYU1IRnRHb0puWXNyT3hMWVd1VGdVRVEzLVZaclRvUTNoMkM0?oc=5",
+   "source": "Новости - Новости и события…"
+  },
+  {
+   "title": "Успех в тайском боксе",
+   "summary": "Спортсмены из Гродно триумфально выступили на чемпионате мира по тайскому боксу в Греции, пополнив копилку двумя золотыми и одной серебряной наградами.",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFBFTVIxUzZ6MjhFZktvUDQzaW9LcUNKcGdwN0dTTmpBcEhLT09uYldFVTBNSVZnc3JIYi1HWXZISmFFYWNxOUJrdngyZnFNRHpxUE1jbzJISkhGeTBCTHl3UXZOajRPcHZzazZ6OTZYMTZUakduUzJmdk5oZWNiSUtTRXPSAYoBQVVfeXFMUFREVmtyS3dwRjM3dVNMWmxOUDJHczQtQjRBMFJXTlVVUF8xMUFKSUFveFp3NzUyNllsbHJaLUJjcXc0TnlhY2c4eExadVUxUFZXRmRNWFRIN2dUek5aSjNscHlkY0VBRGlpTTlJZVFaSWszdzNGUlhwc1R1RG9iaHJIYW5PZ1htMVNB?oc=5",
+   "source": "NewGrodno.By"
+  }
+ ]
+}
