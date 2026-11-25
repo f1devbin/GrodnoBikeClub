@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-25T21:57:08.835758+03:00",
+ "intro": "Всем привет! Ловите порцию отличных новостей из любимого Гродно!",
+ "outro": "Всем отличной недели и крутых поездок!",
+ "weather": {
+  "temp": -1,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 2,
+  "tmin": -1
+ },
+ "rates": {
+  "fiat": [
+   "USD 3,00",
+   "EUR 3,27",
+   "100 RUB 3,66",
+   "10 PLN 7,34"
+  ],
+  "crypto": [
+   "BTC $59 724",
+   "ETH $1 680",
+   "SOL $69,81",
+   "GRAM $0,93"
+  ]
+ },
+ "holidays": [
+  "День гармониста в России",
+  "День государственности Боснии",
+  "Кадрин день в Эстонии"
+ ],
+ "items": [
+  {
+   "title": "Яркий матч в Гродно",
+   "summary": "Баскетболисты «Гродно-93» провели зрелищную и упорную встречу в рамках чемпионата Беларуси против команды «Минск».",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMWtGb1Bhd0dOYmRWaGlheGM2WjM1c2gwMUpwaWhTVW9IY0Q5ek1HVldENkNreThndDlCVU5vcFlYaFREVEdlbDFaMEt3MXVkRjFNZTNULVhDZHJMZ0R6QmJ3M0RMalAxejlRaEZvRzRVNlhLdVR3TkxrV0ZBY1QtOFFBQXZQWmRuZ0JUaVNGbDZXcHJCcUZySTdDaw?oc=5",
+   "source": "CTV.by"
+  }
+ ]
+}
