@@ -1,0 +1,47 @@
+{
+ "date": "2026-11-27T21:39:29.657720+03:00",
+ "intro": "Всем привет! Ловите свежие и классные новости велоспорта и любимого города.",
+ "outro": "Всем отличных поездок и прекрасного настроения!",
+ "weather": {
+  "temp": -3,
+  "desc": "ясно",
+  "icon": "sun",
+  "tmax": 0,
+  "tmin": -4
+ },
+ "rates": {
+  "fiat": [
+   "USD 3,01",
+   "EUR 3,30",
+   "100 RUB 3,66",
+   "10 PLN 7,36"
+  ],
+  "crypto": [
+   "BTC $59 814",
+   "ETH $1 667",
+   "SOL $71,78",
+   "GRAM $0,99"
+  ]
+ },
+ "holidays": [
+  "Черная пятница",
+  "Всемирный день отказа от покупок",
+  "День морской пехоты России",
+  "День самозанятых в России",
+  "День оценщика в России"
+ ],
+ "items": [
+  {
+   "title": "Новая глава для чемпиона",
+   "summary": "Знаменитый белорусский чемпион мира по велоспорту завершил спортивную карьеру в 30 лет. Спасибо за яркие победы и вдохновение!",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlBFY3ktaFRqY0xkU3VEZFZIekhzUVdpZGJJRk5melhhMUNLZUZWdmlYd3duWFUtcjJIYkhMTkVpcWZCN2ZoYjVWT2JpdHRSX3lhVGpuN3hoU1NaUGNVb3B1dGtxMmhfNFV3UlQ3dlVtWHYtZjZCeTVPN0dNQ3lJajdJc20tVUI4dDZyeTg1d0xCWkE?oc=5",
+   "source": "Bet News"
+  },
+  {
+   "title": "Спорт в историческом центре",
+   "summary": "В Гродно появится еще один отличный спортзал! Под него бережно реконструируют красивое столетнее здание.",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSnJUMFRGR0hJT21pbXFqM2RHRlRYM0hoTVNGNGhCQ0FJRHRqZTkxNFh2Nm5vV3lma3JBdHQ3UE5hWVRCcVQ3RnBvbklZd2tJOGtucEg1eURjQklDSC1NQmdVZDhOa0VMQmpra2o1cmtCOEVocldkT25NYkRpMkZ2ajNBUU16MHMyR2xZUzlBWjHSAZABQVVfeXFMUEpyVDBURkdISU9taW1xajNkR0ZUWDNIaE1TRjRoQkNBSUR0amU5MTRYdjZub1d5ZmtyQXR0N1BOYVlUQnFUN0Zwb25JWXdrSThrbnBINXlEY0JJQ0gtTUJnVWQ4TmtFTEJqa2tqNXJrQjhFaHJXZE9uTWJEaTJGdmozQVFNejBzMkdsWVM5QVox?oc=5",
+   "source": "NewGrodno.By"
+  }
+ ]
+}
