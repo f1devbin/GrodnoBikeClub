@@ -1,0 +1,50 @@
+{
+ "date": "2026-11-28T20:19:24.321102+03:00",
+ "intro": "Всем привет! Ловите свежие и вдохновляющие новости из мира велоспорта и нашего любимого Гродно!",
+ "outro": "Всем отличного настроения и ровных дорог!",
+ "weather": {
+  "temp": -3,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": -3,
+  "tmin": -5
+ },
+ "rates": {
+  "fiat": [
+   "USD 3,01",
+   "EUR 3,30",
+   "100 RUB 3,66",
+   "10 PLN 7,36"
+  ],
+  "crypto": [
+   "BTC $59 573",
+   "ETH $1 653",
+   "SOL $70,62",
+   "GRAM $0,97"
+  ]
+ },
+ "holidays": [
+  "Всемирный день сострадания",
+  "Пилиповка в Беларуси"
+ ],
+ "items": [
+  {
+   "title": "Сравнение цен на мотоциклы и велосипеды",
+   "summary": "Заглянули на официальный сайт «Минска» и удивились: современные новые мотоциклы можно сравнить по цене с хорошими горными велосипедами!",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTFhiZ3RWSXFUbWx4cDg5SV9vcDVZUl9Vb2Nackx3UFFKYnd0RVdWUVVBZm91TmxTbnB5MVVxa2JETHBMb0oydWZwUHdsVi1RbDQwMjViXzZHd3M3M1NQcXhKY2hRM1J3MmxyYXhVTVZ5bF8zZXp5c0dTaHFCSTFiWkJBX09PMEFOY3BWSmtTX3lodjR0V3JISk9GajBaTTlRQzREaU91LVFiTUUwVVVjY2k1NjRrLVllbG9zV2NjNXNHWjJyZUdHemREQzZCVW5zeWhaZEdaczVnaFZjeTVYSjFR?oc=5",
+   "source": "Gorodkirov.ru"
+  },
+  {
+   "title": "Новые спортивные объекты в регионе",
+   "summary": "В Гродненской области за год открыли немало классных спортивных площадок, стадионов и бассейнов для активного отдыха.",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yYzhBVkNJWXB2bkhNTHd5QTBZVUVjbHItOVhDMjNHN19MaUJLSnFVdUppNWUxOF9qSl9WMUZocnBtS3R0QlM3WFZWbnJZVGZ2VVBOb0RINHpzNzBGcGdGWEQydlZ6UmV1cmF2RkMxYmI3T2PSAXhBVV95cUxPcGJzbWM5VnRoRmNPejlKV29VVkxGeUpuVGZuXzJtSXIyRDVTRXdTb1ExTjAxbGtFZ3h3Tk5VR2Q5LXF3UVNxVzVwMzRyU2RlcWoxWHdUc1VJMFoweGVLLWRsX1lFUHJkb0NsX3E1Ty02SS1NOWZmclI?oc=5",
+   "source": "NewGrodno.By"
+  },
+  {
+   "title": "Яркая победа наших спортсменов",
+   "summary": "Сборная Гродненской области продемонстрировала отличную игру и одержала победу над соперниками из Гомельской области.",
+   "url": "https://grodnonews.by/news/sport/grodno_pobeda_gomel_khokkey.html",
+   "source": "grodnonews.by"
+  }
+ ]
+}
