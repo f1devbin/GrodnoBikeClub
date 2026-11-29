@@ -1,0 +1,53 @@
+{
+ "date": "2026-11-29T20:23:39.229003+03:00",
+ "intro": "Всем привет! Ловите свежий заряд бодрости и самые интересные новости недели!",
+ "outro": "Всем отличной недели и крутых велопокатушек!",
+ "weather": {
+  "temp": -5,
+  "desc": "ясно",
+  "icon": "sun",
+  "tmax": -2,
+  "tmin": -6
+ },
+ "rates": {
+  "fiat": [
+   "USD 3,01",
+   "EUR 3,30",
+   "100 RUB 3,66",
+   "10 PLN 7,36"
+  ],
+  "crypto": [
+   "BTC $59 861",
+   "ETH $1 654",
+   "SOL $71,81",
+   "GRAM $0,97"
+  ]
+ },
+ "holidays": [
+  "День матери в России",
+  "День работника свеклосахарной отрасли России",
+  "Международный день Библии",
+  "Международный день солидарности с палестинским народом",
+  "День работника Оборонной спортивно-технической организации Кыргызстана"
+ ],
+ "items": [
+  {
+   "title": "Новые спортивные объекты на Гродненщине",
+   "summary": "В уходящем году в регионе открылись современные бассейны и спортплощадки, создавая еще больше классных возможностей для активного отдыха и тренировок.",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMm1raTIyeUxWWHVBSk9kWWt5STNNQUN2dl9jMVFJV1hwNWh1QldMMVFBUVU2YWVBN1UyV2ZCNjF2Z0ZINEl1QWN2cXpaeFZJWTE4YjJ6bzlzNS1qZmhtUm9VczFIWmdyMVNjb3pVQ2VwYVNURTFRUUhodXRSQzFpMXNrZGl2OHl2VUE4Q0huWms3eVl3UERPQ0hyd2FLS3JKYjFKYU1mVFlqN0E?oc=5",
+   "source": "Mamaland"
+  },
+  {
+   "title": "Яркий показ мод в драмтеатре",
+   "summary": "Гродненский драмтеатр удивил зрителей стильным показом мод, подарив всем присутствующим море эстетического удовольствия и вдохновения.",
+   "url": "https://grodnonews.by/news/kultura/grodno_pokaz_mod.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Время чудес и Адвента",
+   "summary": "У католиков начинается особенный и светлый период Адвента в преддверии Рождества, наполняющий улицы города атмосферой тепла и ожидания праздника.",
+   "url": "https://grodnonews.by/news/kultura/advent_rozhdestvo_katoliki.html",
+   "source": "grodnonews.by"
+  }
+ ]
+}
