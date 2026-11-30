@@ -3,8 +3,9 @@
     "max_items": 7,
     "min_cycling": 3,
     "lookback_hours_cycling": 168,
-    "lookback_hours_grodno": 48,
-    "max_input_items": 30
+    "lookback_hours_grodno": 168,
+    "max_input_items": 30,
+    "fill_with_grodno": true
   },
   "queries": {
     "cycling": [
@@ -17,9 +18,9 @@
       "белорусский велогонщик"
     ],
     "grodno": [
-      "Гродно спорт",
-      "Гродно велосипед",
-      "Гродно культура"
+      "Гродно культура",
+      "Гродно туризм",
+      "Гродно велосипед"
     ]
   },
   "direct_feeds": [
@@ -27,7 +28,6 @@
       "url": "https://www.grodnonews.by/rss",
       "kind": "grodno",
       "allowed_categories": [
-        "Спорт",
         "Культура",
         "Туризм",
         "Образование",
@@ -321,7 +321,7 @@
     "enabled": true
   },
   "rates": {
-    "enabled": true,
+    "enabled": false,
     "fiat": [
       "USD",
       "EUR",
