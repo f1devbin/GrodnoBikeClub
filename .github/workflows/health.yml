@@ -2,8 +2,8 @@ name: Digest Health
 
 on:
   schedule:
-    # 09:40 UTC = 12:40 по Минску — после публикации
-    - cron: "40 9 * * *"
+    # 05:40 UTC = 08:40 по Минску — после публикации
+    - cron: "40 5 * * *"
   workflow_dispatch:
 
 permissions:

@@ -2,8 +2,8 @@ name: Velo Digest
 
 on:
   schedule:
-    # 09:00 UTC = 12:00 по Минску (UTC+3, круглый год)
-    - cron: "0 9 * * *"
+    # 05:00 UTC = 08:00 по Минску (UTC+3, круглый год)
+    - cron: "0 5 * * *"
   workflow_dispatch:
 
 # Нужно, чтобы workflow мог закоммитить state.json (память о новостях)
