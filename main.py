@@ -977,6 +977,16 @@ def main():
         log("[error] не заданы TELEGRAM_BOT_TOKEN и/или TELEGRAM_CHAT_ID")
         return 1
 
+    previous = state.get("last_message") or {}
+    if previous.get("message_id") and str(previous.get("chat_id")) == str(chat_id):
+        try:
+            delete_message(token, chat_id, previous["message_id"])
+            log("[telegram] предыдущий пост удалён")
+        except Exception as exc:  # noqa: BLE001
+            log(f"[telegram] не удалось удалить прошлый пост: {type(exc).__name__}: {exc}")
+        state.pop("last_message", None)
+        save_state(args.state, state)
+
     if CFG.get("cover", {}).get("enabled", True):
         try:
             cover = extras.draw_cover(now, weather,
@@ -1013,15 +1023,6 @@ def main():
         new_message_id = sent_result["result"]["message_id"]
     except (TypeError, KeyError):
         pass
-    previous = state.get("last_message") or {}
-    if (new_message_id and previous.get("message_id")
-            and str(previous.get("chat_id")) == str(chat_id)
-            and previous["message_id"] != new_message_id):
-        try:
-            delete_message(token, chat_id, previous["message_id"])
-            log("[telegram] предыдущий пост удалён")
-        except Exception as exc:  # noqa: BLE001
-            log(f"[telegram] не удалось удалить прошлый пост: {type(exc).__name__}: {exc}")
     if new_message_id:
         state["last_message"] = {"chat_id": str(chat_id), "message_id": new_message_id}
         save_state(args.state, state)
