@@ -289,6 +289,10 @@ def allowed(item, now):
     if any(word in text for word in CFG.get("state_keywords", [])):
         return False
 
+    # источники из списка экстремистских ресурсов
+    if is_blocked_source(item):
+        return False
+
     if item["kind"] == "grodno":
         topics = any(word in text for word in CFG["grodno_topics"])
         if not topics:
@@ -349,6 +353,32 @@ def load_holidays():
         return json.loads((BASE / "holidays.json").read_text("utf-8"))
     except Exception:  # noqa: BLE001
         return {}
+
+
+def load_blocked():
+    try:
+        data = json.loads((BASE / "blocked_sources.json").read_text("utf-8"))
+        return ([d.lower() for d in data.get("domains", [])],
+                [n.lower() for n in data.get("names", [])])
+    except Exception:  # noqa: BLE001
+        return [], []
+
+
+BLOCKED_DOMAINS, BLOCKED_NAMES = load_blocked()
+
+
+def is_blocked_source(item):
+    host = (urllib.parse.urlparse(item.get("url", "")).hostname or "").lower()
+    if host:
+        for domain in BLOCKED_DOMAINS:
+            if host == domain or host.endswith("." + domain):
+                return True
+    source = (item.get("source") or "").lower()
+    if source:
+        for name in BLOCKED_NAMES:
+            if name in source:
+                return True
+    return False
 
 
 def todays_holidays(now, data=None):
@@ -844,6 +874,14 @@ def build_report(now, used, mode, weather, rates, result):
     return "\n".join(lines)
 
 
+def delete_message(token, chat_id, message_id):
+    data = urllib.parse.urlencode({"chat_id": chat_id, "message_id": message_id}).encode()
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{token}/deleteMessage", data=data)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        json.loads(resp.read())
+
+
 def send_admin_report(text):
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat = os.environ.get("ADMIN_CHAT_ID")
@@ -969,6 +1007,24 @@ def main():
             save_issue(now, entries, intro, outro, weather, rates, holidays)
         except Exception as exc:  # noqa: BLE001
             log(f"[issue] не сохранён: {type(exc).__name__}: {exc}")
+
+    new_message_id = None
+    try:
+        new_message_id = sent_result["result"]["message_id"]
+    except (TypeError, KeyError):
+        pass
+    previous = state.get("last_message") or {}
+    if (new_message_id and previous.get("message_id")
+            and str(previous.get("chat_id")) == str(chat_id)
+            and previous["message_id"] != new_message_id):
+        try:
+            delete_message(token, chat_id, previous["message_id"])
+            log("[telegram] предыдущий пост удалён")
+        except Exception as exc:  # noqa: BLE001
+            log(f"[telegram] не удалось удалить прошлый пост: {type(exc).__name__}: {exc}")
+    if new_message_id:
+        state["last_message"] = {"chat_id": str(chat_id), "message_id": new_message_id}
+        save_state(args.state, state)
 
     report = build_report(now, used, mode, weather, rates, sent_result)
     if str(os.environ.get("SEND_REPORT", "")).lower() in ("1", "true", "yes", "on"):
