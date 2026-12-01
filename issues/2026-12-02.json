@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-02T02:38:13.954760+03:00",
+ "intro": "Всем привет! Ловите свежий и позитивный велодайджест о любимых байках и новостях недели!",
+ "outro": "К крути педали с улыбкой и отличным настроением!",
+ "weather": {
+  "temp": -3,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": -1,
+  "tmin": -4
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День пушистой нежности",
+  "День 2D-художников",
+  "Национальный день Лаоса"
+ ],
+ "items": [
+  {
+   "title": "Биатлон или велоспорт?",
+   "summary": "Олимпийский чемпион Эмильен Жаклен поделился интересными подробностями о своих заработках в биатлоне и велоспорте.",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPalpLYUZYRmJMWktWS1EyMldINzUySW5JTzQ0ajFJVUt3WU1oZDYxVWMwOVVKNlowT2pWeElyaEVCR3doemtmajYzSGdYNVQ3V0hvRnllWjkzcHdiOG5wX0s5NzlSbDNVZk1aVXZzWmo1RWtKTVRNR1FVRjdWdGplbTJZVktSbHlwZXM5d3FDMTMzYVNLVUQ3dWM4SHFXUGltSWJhUWtoYjJkUG5IMXh3bHV3?oc=5",
+   "source": "Sport5.by"
+  },
+  {
+   "title": "Вторая жизнь советских байков",
+   "summary": "Легендарные велосипеды «Минск» и «Украина» снова в центре внимания — коллекционеры активно ищут эти ретро-модели.",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdE9vX0tVeFpSdWlERml0dm5PRExMVzhyV2pydVFLTm9KTFFRT3hKeTY2V0UwUEtMakdhR1dJeW1vR00xWmNpakVMZ3BfZHdSZ1BNd3cwemtrdkV3UXNOMnpLaWhubkgzMjQtSGc5ZllUS25wSXRtUkp5ODV1eldmX2VoMjlncVNsdm9jOUxVWjY4ZEpIUXBWRmxvQkN0LU9iNVZOeFlFcVEzQkV5QzU5ak5jcnpMRWRtNDZOak14MXVZWDdVQmNxY3ZpYWJyUdIBzgFBVV95cUxOdE9vX0tVeFpSdWlERml0dm5PRExMVzhyV2pydVFLTm9KTFFRT3hKeTY2V0UwUEtMakdhR1dJeW1vR00xWmNpakVMZ3BfZHdSZ1BNd3cwemtrdkV3UXNOMnpLaWhubkgzMjQtSGc5ZllUS25wSXRtUkp5ODV1eldmX2VoMjlncVNsdm9jOUxVWjY4ZEpIUXBWRmxvQkN0LU9iNVZOeFlFcVEzQkV5QzU5ak5jcnpMRWRtNDZOak14MXVZWDdVQmNxY3ZpYWJyUQ?oc=5",
+   "source": "News Telegraf"
+  },
+  {
+   "title": "Новый парк «Старый город» под Гродно",
+   "summary": "Уже в декабре откроется удивительное пространство с 13 историческими зданиями, настоящим паровозом и ремесленными мастерскими!",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONjFSYVBrVmtodzYtZWxjQ0lrSS1Pa3Z2R3gwcHN5Qmh3Qk9vRDloWjJROS1ubERQNWg0TzlVQmNET19rRkVKUEIzbDVjODM3ckNubXN4OUZaS0dyd2MxOHZOUEZSQTRGZGliTjJtc0VKSHAyRlNncUJzRTI4eVpDS3p6cm5UbmtkTjJQcWR0ODZ5bk0ya3JhVEtxVHlYdThZajkySGVCQkJWbks3MlJSd25xY1R4VnpE?oc=5",
+   "source": "TIO.BY"
+  },
+  {
+   "title": "Туристические новинки в Гродно",
+   "summary": "Бюро по туризму Азербайджана провело яркое роуд-шоу в Беларуси, вдохновляя на новые путешествия и веломаршруты.",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTG13NjM3WmtQcmwtSU1ZSlVpcHpwcnBkU0RIYVg4cFF6OW45eGg5Q0tlZk9qZVBiWmRoWG0zY2hDRnhzS0d3MEpkQmxmaEk3ekxuVWgwcWxtUFNzd1BkUGxJT0FfM2hzcmRjd045X3ROWXVCX3ZqbXQ4d195aEt5X2hKRmtyUUxWUm9QcUFrb29jeW9PQXpia1EtSGlpcFVCNUVMb0gzcmUxUG5HTUdxLTJJR1lIYlREZzNRbV9YbjhoQQ?oc=5",
+   "source": "Республиканский союз…"
+  },
+  {
+   "title": "Творческая встреча в Гродно",
+   "summary": "Студенты БФУ приняли участие в душевной гостиной «Беларусь — перекресток национальных культур», познакомившись с традициями региона.",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeUF0emhnQkNFdFNwMVJkMDN1SWVDS3lUS3pwRGh6WkdwNGxGSXBMYzFIUVhYcEFJbWhWTEpla3BRdEJzRzFvazhORWpkVWhIYkhtMngtTGZLSkVMLUtabERZcXdfU0VNUlF2RE9ySXR2Wm8tQTBlc1BadU1Ydi1NWTR3ck9JTjhMYjdVdmxMcV9wMHp4WFgzRlRENEZCOXRVZGQ2WmRlekdnc3FrMGZ3MVRsdU5teGluVHFGUkdQRmJwbjNi?oc=5",
+   "source": "Балтийский федеральный…"
+  }
+ ]
+}
