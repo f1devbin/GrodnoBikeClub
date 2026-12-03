@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-03T07:46:48.600183+03:00",
+ "intro": "Велоновости Беларуси и Гродно: коротко о хорошем.",
+ "outro": "🌿 Хорошего дня и попутного ветра!",
+ "weather": {
+  "temp": -3,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 2,
+  "tmin": -5
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День положительных ответов",
+  "День онлайн-предпринимателя",
+  "Всемирный день компьютерной графики",
+  "Праздник Зул"
+ ],
+ "items": [
+  {
+   "title": "Легенда белорусского велоспорта завершил карьеру – подвело здоровье",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0JYQmJkNzZxa1dycm9JTkpTSTJ2X25EUkZtWU5GVGJ3WTZiVnZEb3RQaUdFb1pwUWdKeXkzZ1BPMGFIX0pZbHJBTUhVUEotbHl2cEJRUEVuVUtUN1pncVpVdUdral9IZk5tWUV6T1BybFZnT2VYcHdlQWtZeXR4N01xN1lnOGNySGlJQnNESHNpRXh5UmZPeFZ4MkJoU0tl?oc=5",
+   "source": "Tochka.by"
+  }
+ ]
+}
