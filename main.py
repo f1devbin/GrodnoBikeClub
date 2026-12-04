@@ -355,6 +355,73 @@ def load_holidays():
         return {}
 
 
+def telegram_api(token, method, params):
+    data = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=data)
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        body = json.loads(resp.read())
+    if not body.get("ok"):
+        raise RuntimeError(body.get("description", "telegram error"))
+    return body
+
+
+def load_leaderboard(chat_id):
+    cfg = CFG.get("leaderboard") or {}
+    if not cfg.get("enabled"):
+        return []
+    query = urllib.parse.urlencode({"chat_id": chat_id, "period": cfg.get("period", "day")})
+    url = os.environ.get("LEADERBOARD_URL") or cfg.get("url")
+    data = None
+    if url:
+        raw = http_get(url + ("&" if "?" in url else "?") + query)
+        if raw:
+            try:
+                data = json.loads(raw)
+            except Exception:  # noqa: BLE001
+                data = None
+    else:
+        path = BASE / "leaderboard.json"
+        if path.exists():
+            try:
+                data = json.loads(path.read_text("utf-8"))
+            except Exception:  # noqa: BLE001
+                data = None
+    if not isinstance(data, dict):
+        return []
+    return [e for e in data.get("entries", []) if e.get("distance_m")]
+
+
+def filter_chat_members(token, chat_id, entries):
+    if not token or not chat_id:
+        return entries
+    result = []
+    for entry in entries:
+        uid = entry.get("telegram_id")
+        if not uid:
+            continue
+        try:
+            body = telegram_api(token, "getChatMember", {"chat_id": chat_id, "user_id": uid})
+            status = body["result"].get("status")
+            if status in ("creator", "administrator", "member") or (
+                    status == "restricted" and body["result"].get("is_member")):
+                result.append(entry)
+        except Exception:  # noqa: BLE001
+            continue
+    return result
+
+
+def leaderboard_items(entries):
+    if not entries:
+        return []
+    top = int((CFG.get("leaderboard") or {}).get("top", 5))
+    return entries[:top]
+
+
+def fmt_km(distance_m):
+    km = float(distance_m) / 1000.0
+    return f"{km:,.1f}".replace(",", " ").replace(".", ",") + " км"
+
+
 def load_blocked():
     try:
         data = json.loads((BASE / "blocked_sources.json").read_text("utf-8"))
@@ -407,7 +474,7 @@ def weather_text(weather):
     return f"Гродно, {weather['temp']:+d}°, {weather['desc']}"
 
 
-def render(now, intro, entries, outro, rates=None, weather=None, holidays=None):
+def render(now, intro, entries, outro, rates=None, weather=None, holidays=None, leaders=None):
     day = now.astimezone(TZ)
     wl = weather_text(weather)
     head = [
@@ -430,6 +497,15 @@ def render(now, intro, entries, outro, rates=None, weather=None, holidays=None):
 
     fiat, crypto = extras.rates_lines(rates)
     tail = []
+    if leaders:
+        tail.append("🚴 Лидеры дня")
+        for index, entry in enumerate(leaders, 1):
+            name = entry.get("name") or "Участник"
+            tail.append(f"{index}. {name} — {fmt_km(entry['distance_m'])}")
+        note = (CFG.get("leaderboard") or {}).get("note")
+        if note:
+            tail.append(note)
+        tail.append("")
     if holidays:
         tail.append("🎉 Сегодня: " + " · ".join(holidays[:HOLIDAY_CAP]))
         tail.append("")
@@ -452,7 +528,7 @@ def render(now, intro, entries, outro, rates=None, weather=None, holidays=None):
     return text
 
 
-def render_rich(now, intro, entries, outro, rates=None, weather=None, holidays=None):
+def render_rich(now, intro, entries, outro, rates=None, weather=None, holidays=None, leaders=None):
     """Красивый пост в формате rich message (Bot API 10.x)."""
     day = now.astimezone(TZ)
     wl = weather_text(weather)
@@ -477,6 +553,16 @@ def render_rich(now, intro, entries, outro, rates=None, weather=None, holidays=N
             parts.append(
                 f"<p><a href=\"{html.escape(entry['url'], quote=True)}\">→ {label}</a></p>"
             )
+
+    if leaders:
+        parts.append("<hr/>")
+        parts.append("<p>🚴 <b>Лидеры дня</b></p>")
+        parts.append("<ol>" + "".join(
+            f"<li>{html.escape(e.get('name') or 'Участник')} — {fmt_km(e['distance_m'])}</li>"
+            for e in leaders) + "</ol>")
+        note = (CFG.get("leaderboard") or {}).get("note")
+        if note:
+            parts.append(f"<p><i>{html.escape(note)}</i></p>")
 
     if holidays:
         parts.append("<hr/>")
@@ -938,6 +1024,13 @@ def main():
     if holidays:
         log("[holidays] " + "; ".join(holidays))
 
+    chat_id_env = os.environ.get("TELEGRAM_CHAT_ID", "")
+    token_env = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    leaders = leaderboard_items(
+        filter_chat_members(token_env, chat_id_env, load_leaderboard(chat_id_env)))
+    if leaders:
+        log(f"[leaderboard] участников: {len(leaders)}")
+
     entries, used, intro, outro, mode = None, [], "", "", "simple"
     if ai_ready and items:
         try:
@@ -953,8 +1046,8 @@ def main():
         entries, used, intro, outro = simple_message(items, now)
         mode = "simple"
 
-    classic = render(now, intro, entries, outro, rates, weather, holidays)
-    rich = render_rich(now, intro, entries, outro, rates, weather, holidays)
+    classic = render(now, intro, entries, outro, rates, weather, holidays, leaders)
+    rich = render_rich(now, intro, entries, outro, rates, weather, holidays, leaders)
 
     log(f"[digest] режим: {mode}, новостей: {len(entries)}, "
         f"rich: {len(rich)} симв., classic: {len(classic)} симв.")
