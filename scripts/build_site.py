@@ -381,11 +381,13 @@ def main():
     for index, issue in enumerate(issues):
         prev_issue = issues[index + 1] if index + 1 < len(issues) else None
         next_issue = issues[index - 1] if index > 0 else None
-        html_text = page(issue, issues, is_index=(index == 0),
-                         prev_issue=prev_issue, next_issue=next_issue)
-        (SITE_DIR / f"{issue['date'][:10]}.html").write_text(html_text, "utf-8")
+        dated = page(issue, issues, is_index=False,
+                     prev_issue=prev_issue, next_issue=next_issue)
+        (SITE_DIR / f"{issue['date'][:10]}.html").write_text(dated, "utf-8")
         if index == 0:
-            (SITE_DIR / "index.html").write_text(html_text, "utf-8")
+            (SITE_DIR / "index.html").write_text(
+                page(issue, issues, is_index=True,
+                     prev_issue=prev_issue, next_issue=next_issue), "utf-8")
 
     (SITE_DIR / "404.html").write_text(not_found(issues), "utf-8")
     (SITE_DIR / "feed.xml").write_text(feed(issues), "utf-8")
