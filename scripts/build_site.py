@@ -162,14 +162,16 @@ def head(issue, is_index, prev_issue, next_issue):
     ld["name" if is_index else "headline"] = title
     if is_index:
         ld["publisher"] = {"@type": "Organization", "name": TITLE,
-                           "logo": {"@type": "ImageObject", "url": url_for("assets/og.png")}}
+                           "logo": {"@type": "ImageObject", "url": image}}
     else:
         ld.update({
             "datePublished": published,
             "dateModified": published,
             "mainEntityOfPage": canonical,
+            "image": [image],
             "author": {"@type": "Organization", "name": TITLE},
-            "publisher": {"@type": "Organization", "name": TITLE},
+            "publisher": {"@type": "Organization", "name": TITLE,
+                          "logo": {"@type": "ImageObject", "url": image}},
         })
         ld["about"] = {
             "@type": "ItemList",
@@ -215,7 +217,7 @@ def head(issue, is_index, prev_issue, next_issue):
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(image)}">
 <link rel="alternate" type="application/rss+xml" title="{esc(TITLE)}" href="{url_for('feed.xml')}">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>"""
 
@@ -319,7 +321,7 @@ def not_found(issues):
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title><meta name="robots" content="noindex">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head><body>
 <main class="wrap" style="padding-top:80px">
