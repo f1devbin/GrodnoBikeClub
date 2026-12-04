@@ -162,6 +162,7 @@ def head(issue, is_index, prev_issue, next_issue):
     ld["name" if is_index else "headline"] = title
     if is_index:
         ld["publisher"] = {"@type": "Organization", "name": TITLE,
+                           "url": CHANNEL or url_for(),
                            "logo": {"@type": "ImageObject", "url": image}}
     else:
         ld.update({
@@ -169,7 +170,8 @@ def head(issue, is_index, prev_issue, next_issue):
             "dateModified": published,
             "mainEntityOfPage": canonical,
             "image": [image],
-            "author": {"@type": "Organization", "name": TITLE},
+            "author": {"@type": "Organization", "name": TITLE,
+                       "url": CHANNEL or url_for()},
             "publisher": {"@type": "Organization", "name": TITLE,
                           "logo": {"@type": "ImageObject", "url": image}},
         })
