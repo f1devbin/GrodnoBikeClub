@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04T08:50:04.367272+03:00",
+ "intro": "Всем привет! Ловите свежие городские новости из любимого Гродно.",
+ "outro": "Всем отличного настроения и ровных дорог!",
+ "weather": {
+  "temp": 3,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 4,
+  "tmin": 2
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День душистых носков",
+  "День заказов подарков и написания писем Деду Морозу",
+  "Международный день банков",
+  "День Марены"
+ ],
+ "items": [
+  {
+   "title": "Гродно готовится к праздникам",
+   "summary": "Любимый город постепенно преображается и начинает радовать жителей праздничной новогодней и рождественской атмосферой.",
+   "url": "https://grodnonews.by/news/kultura/grodnenshchina_novy_god_rozhdestvo.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Молодежные инициативы в Гродно",
+   "summary": "На недавнем фестивале талантливая молодежь представила классные проекты — от творческих мастерских до новых туристических точек.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNnpxbkZaVkV0dWpSWXJuVnRjdXRJQnVpdjk3NDNuU0w5aXZQV2xEZ21raXktUEZzR2k2aDllNl9na1RqdW1SRFBCaFdVR2t2cHVCYlR1ekEySEE5c0RJeVJjSHhnNGpwZ2dMTGhVWnNYeTdwNW82eFl2NDUwTWxHMDJ0M2pONFpJQVplUEtUbVZtUjFOMVB6ZGxDWHpYSHR0VnlFVGhSbkFPNW8wcWZ1ZzlJZXB2eHNlWTNkZVVrb0oza0Nwd2VMcUwydktmQzk5MWFMUmlBX3FIdlFq?oc=5",
+   "source": "Новости Беларуси | БелТА"
+  }
+ ]
+}
