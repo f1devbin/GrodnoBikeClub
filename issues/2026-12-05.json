@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-05T17:07:33.274575+03:00",
+ "intro": "Всем привет! Ловите свежие и вдохновляющие новости из мира велоспорта и любимого Гродно.",
+ "outro": "Всем отличного настроения и ровных дорог!",
+ "weather": {
+  "temp": 3,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 4,
+  "tmin": 2
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День поющих звезд",
+  "День ниндзя",
+  "Международный день добровольцев",
+  "Всемирный день почв"
+ ],
+ "items": [
+  {
+   "title": "Триумф на Гран-при Москвы по велоспорту!",
+   "summary": "Наши белорусские атлеты показали отличный результат и завоевали 16 медалей на престижных соревнованиях в Москве. Гордимся нашими спортсменами и желаем им новых побед!",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS2NNY0tCbmlGMjROUzJCeUlWQ2hPUmNEMnBNSmFNWmpOMTF3M0ZFM01aeHN2UWVIS3l5UldSTTZWcDQySHBDX0dqcEtPc196ajJKS242cmRfdEdFNmE5NG1iRnBfN2FCNDBPN0pZMXlUZlllWklaS1l1TWhwbV9QdmtaX2JpNHBSR3hxcmlRckdRZTh3aDZCdE15SV9EM0xvWkowdXNMc25wd2tVOHhkYUE2YXNYbjQ?oc=5",
+   "source": "Sport5.by"
+  },
+  {
+   "title": "Новые виды со смотровой площадки в Гродно",
+   "summary": "На Замковой горе установили стильные стеклянные панели. Теперь любоваться панорамой города и планировать новые веломаршруты стало еще приятнее!",
+   "url": "https://grodnonews.by/news/kultura/zamkovoy_gory_steklyannye_paneli.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Гродненское сграффито покорило Лондон",
+   "summary": "Красивое фото сграффито на здании торгового центра «Корона» заняло почетное третье место на международном конкурсе в Великобритании. Отличный повод для гордости за родной город!",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1idnVEWTV6YjRfOGdMSk50aDRRTnN6UmI4NDJ4X1VsRzVPbWRyd2ZOM1B6UHo2cWNEMWs4MUNpS3VQU0d6ZnpFcF9FVTNxUS1yOWw4VmpCYXhFM2plZG9MbVEwcGJCaEs0dmc?oc=5",
+   "source": "Hrodna.life - новости Гродно…"
+  }
+ ]
+}
