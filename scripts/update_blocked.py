@@ -18,7 +18,7 @@ TLD = (r"(?:by|ru|com|org|net|info|io|eu|tv|me|co|online|site|biz|pro|ua|pl|"
        r"lt|lv|kz|de|fm|cc|xyz|top|best|life|world|space|news|media|press|club|"
        r"shop|store|blog|link|click|app|dev|ai|tech|today|digital|host|partner|"
        r"report|review|page|website)")
-DOMAIN = re.compile(r"(?<![\w./-])((?:[a-z0-9][a-z0-9-]{1,62}\.)+" + TLD + r")\b", re.I)
+DOMAIN = re.compile(r"(?<![a-z0-9-])((?:[a-z0-9][a-z0-9-]{1,62}\.)+" + TLD + r")\b", re.I)
 PLATFORMS = {"vk.com", "facebook.com", "youtube.com", "twitter.com", "x.com",
              "instagram.com", "ok.ru", "t.me", "telegram.org", "wikipedia.org",
              "google.com", "yandex.ru", "cloudfront.net", "wordpress.com",
@@ -49,15 +49,15 @@ def to_text(raw, suffix):
 
 def extract(text):
     domains, names = set(), set()
+    for found in DOMAIN.finditer(text):
+        value = re.sub(r"^(www|m|mobile|amp|web)\.", "", found.group(1).lower())
+        if value in PLATFORMS:
+            continue
+        if found.end() < len(text) and text[found.end()] == "/":
+            continue
+        domains.add(value)
     for match in re.finditer(r"[Ии]нтернет-ресурс", text):
         segment = text[match.start():match.start() + 260].split(";")[0]
-        for found in DOMAIN.finditer(segment):
-            value = found.group(1).lower()
-            if value in PLATFORMS:
-                continue
-            if found.end() < len(segment) and segment[found.end()] == "/":
-                continue
-            domains.add(value)
         for name in re.findall(r"[«\"]([^«»\"]{3,80})[»\"]", segment):
             name = " ".join(name.split())
             if re.match(r"^[А-ЯЁA-Zа-яёa-z][А-ЯЁA-Zа-яёa-z0-9 \-]{3,59}$", name):

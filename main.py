@@ -378,6 +378,9 @@ def is_blocked_source(item):
         for name in BLOCKED_NAMES:
             if name in source:
                 return True
+        for domain in BLOCKED_DOMAINS:
+            if domain in source:
+                return True
     return False
 
 
