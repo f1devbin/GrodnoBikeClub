@@ -1,6 +1,9 @@
 name: Site
 
 on:
+  schedule:
+    # ежедневно после публикации — пересобрать сайт, даже если пуш был токеном Actions
+    - cron: "20 5 * * *"
   push:
     branches: [main]
     paths:
