@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-09T21:45:52.195062+03:00",
+ "intro": "Всем привет! Ловите порцию отличных новостей из любимого Гродно для вдохновения!",
+ "outro": "Всем ровных дорог и отличного настроения!",
+ "weather": {
+  "temp": 0,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 2,
+  "tmin": -1
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День имбирного чая"
+ ],
+ "items": [
+  {
+   "title": "Уникальный туристический проект «Старый город»",
+   "summary": "Под Гродно полным ходом идет строительство нового комплекса: легендарный паровоз уже на месте, а масштабное открытие запланировано на весну 2027 года.",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMXZTYmtFRkR5S1JEWTJ1M1lua0NYOUVFM05wbmNKZlZvbVVGemtBRnluclJubkVrX1dzRGxmSld4Ty02UG02NFJVRHd6MGlIVFF1OVk4LWMzb01QWEtMTmRSRzRyVWs5VWVoN0N5QU1rU0xOZ0E0UGtvMmNXRDZYdkZvMjlXZlVuYWxqNC00aGFabks2RUt4dm9iMTdPdzUxVmZFazNqNHFJcnk1UlhCdXpB?oc=5",
+   "source": "TIO.BY"
+  },
+  {
+   "title": "Форум молодых специалистов культуры",
+   "summary": "Областная встреча в Гродно объединила почти полсотни талантливых ребят, готовых развивать культурную жизнь региона.",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOW5JZTJ4SkM0cEZic1FoT3FJYXdRSEFheFZiZmdDZFdRZ0NmVExlVmxRS1d5NlZBbTZXVG5Na2tqRW4taVlSLUhZX29PLWxXSm5tYVNEdHlTcTd2ekd3MmljUG5WbnNlYzNXTzI2YVNEM2kwN0p6YldZRjZjUnQ0cHAyMmNMWnJ4cm4tYXBHRE9FcWFjS2pNSloxVDBWd3B2Z3NvbXpjYVBQdEpOVlV3LTdtZ1lhbkVZSnFaQWdVSTBVZTlpTWVORTZrQmlqYUxQVThnVg?oc=5",
+   "source": "Гродно Плюс"
+  }
+ ]
+}
