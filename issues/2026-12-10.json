@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-10T23:43:24.563082+03:00",
+ "intro": "Привет, велодрузья! Ловите свежие и вдохновляющие новости из Гродно.",
+ "outro": "Всем отличных поездок и прекрасного настроения!",
+ "weather": {
+  "temp": 1,
+  "desc": "морось",
+  "icon": "rain",
+  "tmax": 1,
+  "tmin": -1
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "Праздник лоботрясов",
+  "День прав человека",
+  "Международный день прав животных",
+  "Нобелевский день — церемония вручения Нобелевской премии"
+ ],
+ "items": [
+  {
+   "title": "Таланты Гродно зажигают огни",
+   "summary": "В городе вовсю идет яркий отборочный тур на любимый многими фестиваль «Славянский базар».",
+   "url": "https://grodnonews.by/news/kultura/grodno_otbor_slavyanskiy_bazar.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Встреча поколений идей",
+   "summary": "Опытные работники культуры Гродненщины поделились с молодежью вдохновением и секретами личностного роста.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc0dHb1RfbGVXQlZFTXJxdndkblZOTGJTT2hoVGpNdHZsWDJKbGRvLTVsT2NfbV9fLTVSNTlmVThZbVlNN2hFdEtYNS1EYTRhZ2cxc1FIcXp4VGtLTUwzUlBSODQwNENwdXlONlNmTXFEZUpOTnBHUEtLZXUwemJMaWd6a2U2aGFYOWgwbHc5R2lZNzFfbGJaSHN1a3VRUG5CNjMxV0c2MHlWVjlyd2l5Sm5zVWI0SXFhMlM2b3FMczFLUS1LMHJfYlJQQ2VhTjVmMzhsYXdkdWZ6cV8w?oc=5",
+   "source": "Новости Беларуси | БелТА"
+  }
+ ]
+}
