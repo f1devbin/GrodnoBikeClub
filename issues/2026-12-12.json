@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-12T00:50:38.127819+03:00",
+ "intro": "Всем привет! Ловите свежие и интересные новости из любимого Гродно!",
+ "outro": "Всем отличных поездок и прекрасного настроения!",
+ "weather": {
+  "temp": 1,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 1,
+  "tmin": -1
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День почесывания за ухом",
+  "День пряничного домика",
+  "Международный день всеобщего охвата услугами здравоохранения",
+  "Международный день нейтралитета",
+  "Праздник Девятнадцатого дня месяца Масаил"
+ ],
+ "items": [
+  {
+   "title": "Выставка винтажной моды",
+   "summary": "В Гродно открылась удивительная выставка старинных платьев и изящных аксессуаров прошлых эпох. Отличный повод заглянуть туда на прогулке!",
+   "url": "https://grodnonews.by/news/kultura/grodno_vystavka_starinnykh_platev.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Зимняя сказка в театре",
+   "summary": "Гродненский драмтеатр радует юных зрителей и их родителей новой постановкой «Двенадцать месяцев». Прекрасный вариант для семейного выхода в город!",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWUxamwxUDRLSkVQSndUTi1keWo2Wjc2OUVxeVA5LUxrbXpOX19ITkNsdDlXeEZZYzNibXMtaWRCNktsNmZ6dGFBZ3JYNGotT2VOcVAwNWpyRlFFbzZoQ2lzSEZoaGd1MzF3SWdjWXNBZThTbV9zQWZ0WU5qZVNtby1zbw?oc=5",
+   "source": "Гродненская правда"
+  },
+  {
+   "title": "Развитие туризма в регионе",
+   "summary": "В Гродно прошла важная встреча туристического бизнеса с Национальным агентством. Город становится еще гостеприимнее для путешественников!",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRElRSVJlb0V3ME9HNUtQeGhXVTlYaHZ5SUpvS3BfWGoxaFg5REt6VFh4OGtITWtET25ianlkc2JXUEw3ZExOVnVBZFFndXpxcFYzQmpsaEFOUVpCcHR6Rkg1YWphZ1kwM3NvWUZxZGFUbzhRaXZZUVktYXVnX2R6WjlsYjQ3RmZyUjVVRENpeWRtdllJLXYtdFRUcjR3OUJvSXkzWkNpMnBYa2FhR1d0TjNiblo1ci1Nd1lrWGV3dTFodzllWGwxRXlDR3g2d29PUGhTbHZCV0JMSExrdjBj?oc=5",
+   "source": "Республиканский союз…"
+  },
+  {
+   "title": "Дорога на Славянский базар",
+   "summary": "В Гродно прошел яркий региональный отбор на знаменитый фестиваль искусств. Талантливые участники показали себя во всей красе!",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaF8zQ284R2lRSDk2aHVaUWdOVnBLUFZOMldoYzZUb092eUp3QnVxYzBJLVdvSTRBaHBfb1VSXzc2dWxaTVR1TVVFajA5NUpibDdNUFZ6WUItOWY4czYxOGZKdVVJWnB4eGRMX3M1eC11cm02aGd1WGo0c0JBdy1KWEpXLU1fX1BZZGd2NVRoTjF6WmV6d2F0ZXZxN01jYUh4TzRYQnFpeHRPY2tkdHV2WmZUNklqd3cxN3pLS3IwS0JIeFVZ?oc=5",
+   "source": "News.by"
+  }
+ ]
+}
