@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-13T22:49:00.575692+03:00",
+ "intro": "Всем привет! Ловите порцию отличных новостей из любимого Гродно.",
+ "outro": "Всем отличных поездок и прекрасного настроения!",
+ "weather": {
+  "temp": -2,
+  "desc": "небольшой снег",
+  "icon": "snow",
+  "tmax": 0,
+  "tmin": -2
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День скрипки",
+  "День медведя"
+ ],
+ "items": [
+  {
+   "title": "Гродно готовится к праздникам!",
+   "summary": "Город вовсю готовится к встрече Нового года: нас ждут праздничные программы, уютные ярмарки и нарядные ёлки!",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb2ZJQ0N4eFAxb2VDSVFiRkZMVG8xVEdSY1NhalZSRkRvZHJ4cHVvRVlJZjFBdlJFd19HdGs3RHJwa29KNzVGZThXV0NkZ2lVa3dPQTg3TmRqeVBZR3BhdHgyUHJ5NFFHTkNRTkcyYU80bTh0S1lRSENqa2V6NDJ3MjNfM1pVdmFhVmkwUHY2SUw4Q1E?oc=5",
+   "source": "Южная служба новостей"
+  },
+  {
+   "title": "Прогулка по «Старому городу»",
+   "summary": "Стоит оценить масштаб уникального проекта в Коробчицах под Гродно — отличное место для зимней прогулки всей семьей.",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRGxuTnBZNFhlWnpOOHloQXk0bi01a2JtS3hxY0Z2bjBjQkZaQ1dmQzBoUDdfZm1uS0xuNy1sVDVlYUdLTWVEdEExYURENkQ4Rko3UzM5ZzJwNkNkdTVuN3A2S1lJbm1GU2c3UlZkUWx1eFAzOTJxNGJyVEdQMXMzNHVrZ1ROQlQ1elNDRnpWTzB3XzFoSWk4ZlAtUDA0ejJPWFRQY3ZsNHJ2aUJZZ09yLWI3aXZJbUo4SERaMlIzdzY5QTk4NmwxRTJRTXBfQdIBzgFBVV95cUxQRGxuTnBZNFhlWnpOOHloQXk0bi01a2JtS3hxY0Z2bjBjQkZaQ1dmQzBoUDdfZm1uS0xuNy1sVDVlYUdLTWVEdEExYURENkQ4Rko3UzM5ZzJwNkNkdTVuN3A2S1lJbm1GU2c3UlZkUWx1eFAzOTJxNGJyVEdQMXMzNHVrZ1ROQlQ1elNDRnpWTzB3XzFoSWk4ZlAtUDA0ejJPWFRQY3ZsNHJ2aUJZZ09yLWI3aXZJbUo4SERaMlIzdzY5QTk4NmwxRTJRTXBfQQ?oc=5",
+   "source": "СБ. Беларусь сегодня"
+  },
+  {
+   "title": "Новые туристические точки",
+   "summary": "Сотрудники Национального агентства по туризму оценили ход строительства новых интересных объектов в Гродно.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXlZN1BUckZEZ2ozUV9JZWRMWUlzRTFMendWSGVDTGl4LTA2cU94QWR6Zl9JY0xURGJEc1Z5X21nT2hBelZQRjVfSUZiOHFBUVpDaFdaeVZQMS1JeUdHOUo1VWdnaVFCTWxIMWthTXA4Nk1DZTdUVjVkUnQzSlM4VmNOZVV3X1F0T0VyN1N4Ty1OTGlW0gGaAUFVX3lxTFBFMmE5V1Z5eURRbmQyTkZIaFZSYmFGMW54VTZPaFNHc293b1JlLWExc25lOFh2cHNmN0ZBNmJXb21lSnhnS0Q5MlFsSFg1bS15UWIyT2tmeXVubDVOUTN3TFJjdzRZLXVaQjZadHVRcGotSGR0eXQwUVo0UHkyVjBnYmVOdks5M3NrQ2lYNGNoeFQyS0xkMW5uQlE?oc=5",
+   "source": "NewGrodno.By"
+  }
+ ]
+}
