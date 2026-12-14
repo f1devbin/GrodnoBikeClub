@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-14T11:46:55.444367+03:00",
+ "intro": "Всем привет! Ловите свежие и вдохновляющие новости из Гродно для отличного настроения.",
+ "outro": "Всем ровных дорог и отличных велопрогулок!",
+ "weather": {
+  "temp": -2,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": -1,
+  "tmin": -5
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День кривляния",
+  "День башкирского языка",
+  "Наумов день",
+  "Международный день обезьян"
+ ],
+ "items": [
+  {
+   "title": "Преображение «Старого города»",
+   "summary": "В агротуристическом комплексе «Коробчицы» продолжается увлекательное обустройство «Старого города», которое скоро порадует всех посетителей новыми красивыми уголками.",
+   "url": "https://grodnonews.by/news/kultura/korobchitsy_obustraivayut_staryy_gorod.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Новая жизнь «Белорусских Мальдив»",
+   "summary": "Знаменитые «Белорусские Мальдивы» ждет масштабное и яркое преображение — скоро здесь появится современный и уютный курорт для прекрасного отдыха.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR1RqRS0yZHdVTEhHZmlRRlAzS3diei1jSlJjZFRuX2E2SVJhWEF6cDV6ay1tRktVUWZJOXlxclItMmVqOHc2b1dkeWxHcGplYTc2Mms1bkhJQjloUmZ1N3B5VnR2cWt6LXRDSVZTbndXRVRRemZXeHpBWkJGTFNYZi11RklHN3VEa2fSAY8BQVVfeXFMT2Q5TVdRN3lIZ2NPVVRXb3RXbEp3WU1MSkpMM29sSENRVTdJZTQ3NHhCMFlWei12UWRFekxUSzRTcENHNjZpS2kxQ2xnb0dwbUt4UWphOG5oRlJibDhsSUJXVG1PRHhTSk82SElWcjZTWjk1QUJsaG5zbHNVbzlwazY5NnpuS1lzUXhJRmttMm8?oc=5",
+   "source": "NewGrodno.By"
+  }
+ ]
+}
