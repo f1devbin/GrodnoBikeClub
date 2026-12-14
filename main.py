@@ -974,6 +974,19 @@ def main():
                 log(f"[cover] ошибка: {type(exc).__name__}: {exc}")
         return 0
 
+    if not CFG.get("telegram", {}).get("enabled", True):
+        log("[telegram] публикация отключена — собираю новости без отправки")
+        if used:
+            mark_sent(state, used, now)
+            save_state(args.state, state)
+            log(f"[state] записано {len(used)} новостей")
+            try:
+                save_issue(now, entries, intro, outro, weather, rates, holidays)
+                log("[issue] выпуск сохранён для сайта")
+            except Exception as exc:  # noqa: BLE001
+                log(f"[issue] не сохранён: {type(exc).__name__}: {exc}")
+        return 0
+
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat_id = os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat_id:
