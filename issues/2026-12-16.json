@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-16T03:54:45.791549+03:00",
+ "intro": "Всем привет! Ловите порцию отличных новостей из любимого Гродно!",
+ "outro": "Всем чудесного настроения и ровных дорог!",
+ "weather": {
+  "temp": 0,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 3,
+  "tmin": -1
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День лохматых"
+ ],
+ "items": [
+  {
+   "title": "Главная ёлка и Терем Деда Мороза",
+   "summary": "В Гродно зажигают главную ёлку города и открывают уютный Терем Деда Мороза с интересными мастер-классами для всей семьи.",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuWFBrcXg5YXpqTmtaTmdJV1RySWNsM2dWaXFYYWF1OG85UE4wYWU2OGI5cFIzZ3JsbEVPYjh5RjdyTWtmNTg4SHQ5bE5TdTVqNmszOUxXU2d5cmZPQTFubW43bWprazF6amg1WjVTbnhpNjVHM0c3ZFc1ZU4?oc=5",
+   "source": "Гродненская правда"
+  }
+ ]
+}
