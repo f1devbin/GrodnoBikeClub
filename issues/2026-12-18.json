@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-18T13:55:37.821371+03:00",
+ "intro": "Всем привет! Ловите свежие новости из мира велоспорта и любимого Гродно!",
+ "outro": "Всем отличных поездок и прекрасного настроения!",
+ "weather": {
+  "temp": 2,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 2,
+  "tmin": 0
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День сворачивания в клубок",
+  "День неудачника"
+ ],
+ "items": [
+  {
+   "title": "Новый статус российских гонщиков",
+   "summary": "Международный союз велосипедистов присвоил нейтральный статус пяти российским спортсменам для участия в стартах.",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMEEzTzZ1U1dDT05aMGhvRHVCYkJnazNyc0t1MC03dDVHdzhWaFMxS21VZ1gzRWdlYk5HUVFLOHVBekIzcGxMd3NaS3ppbHRvNE5kbDBGaXk3ODZOa0YzdDlhazNIWVV4VkhMRlRGSnJtZDZuM3E0QmdfWG8tSGZoei1JczN6NE4xNjF2dF9UcGdpN2l3b1Y5Ql9ZUjBnZ2ltUmfSAacBQVVfeXFMT3pZT2pEdWZWMm5abW5wZ0JQVEJ4ZXc5WUhVTWFsSmFCOFVPTUJTV213UkpoUEdSb1QyM1VLV1hhZVhQcUludkYtNHg4amR6U3pjQ2dNU01VWjZxbE52b1RhRWZPREdDUzRvNTN5cVRiTkwtYTJkRnJFOUlqeW44WlpCSlpzTHgxNzZDOUx5Y1BKVWRKZnZxaFljNHZ2M2JqU2hacjJTWXc?oc=5",
+   "source": "Sport24.ru"
+  },
+  {
+   "title": "Открываем Гродненщину по-новому",
+   "summary": "Регион активно развивает внутренний туризм и создает крутые точки притяжения для любителей путешествий и активного отдыха.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnN5Y09xY0pTLURGZS1tQnBHaWczaC10bk1VV28yQVNTOXE3UzJjZVR6TGRmaEFZUVB5NElnc2x2MzZOVzVmSmxWb2VFMGRFMVZQbmo4VWR3UlF3Z2xEOGFveDE4VVJwNy0wMnd1T00xU21PUjlSSWcwYnM0S0NqV2JhRFk2Vk5xOTE5ZDMxV0NISDZi?oc=5",
+   "source": "гродненское областное…"
+  },
+  {
+   "title": "Яркий праздник культур в Гродно",
+   "summary": "В городе прошел красочный XIV Республиканский фестиваль национальных культур, подаривший всем море позитивных эмоций.",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVndsa0otaXNKbTlrUTlOVUFkU0gya0FSZlpJYnpuRzRKSlgwcTR0R29Cazh4TFQ4anRpVWh0VDlOc3cySlZ2a3NvTzFObXpmM0puMXlSYlZOYzVTb3FF?oc=5",
+   "source": "Лидская газета"
+  },
+  {
+   "title": "Юбилей легендарного артиста",
+   "summary": "Гродненские издания отметили 105-летие со дня рождения Юрия Никулина, вспомнив интересные факты из жизни великого актера.",
+   "url": "https://grodnonews.by/news/kultura/yuriy_nikulin_105_let_fakty.html",
+   "source": "grodnonews.by"
+  }
+ ]
+}
