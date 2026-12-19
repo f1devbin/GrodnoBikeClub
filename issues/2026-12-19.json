@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-19T13:27:06.773553+03:00",
+ "intro": "Привет, велодрузья! Ловите порцию отличных новостей из любимого Гродно.",
+ "outro": "Всем ровных дорог и отличного настроения!",
+ "weather": {
+  "temp": 3,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 3,
+  "tmin": 1
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День морозных узоров",
+  "Международный день помощи бедным"
+ ],
+ "items": [
+  {
+   "title": "Новогодняя ночь 2027 в Гродно",
+   "summary": "На площади Ленина готовится яркая праздничная программа, которая отлично подойдет для зимней прогулки на свежем воздухе.",
+   "url": "https://grodnonews.by/news/kultura/novogodnyaya_noch_2027_programma.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Развитие туризма в Гродно",
+   "summary": "Городские власти уделяют особое внимание развитию туризма, что обязательно порадует всех любителей велопутешествий и новых маршрутов.",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRzM4Q081dXQxb0xucnZiUmZoQnI4MTNkNkFHLXJicDZlRUxCUzdJbmQ2UWdOdndhX0FLa2JIaUs4SVhVMnV5OWpUMVZ3VmVvNWNXbUVwSkplb3k3SzV2RnZsQ2g0a05pWDJnOGlvSm8tYk00NmxmWVEwWXFiUzRUTW53Z0ZwNWFzNnFDUDJyZWR4Y29obDE3VG5aMmJBUUJlQmI3ZGhVUDBFNXo3Y3cyMEJQd3N4UGhzUzVIWEMyUnVpS1dPYnd3dHExY3A?oc=5",
+   "source": "Гродно Плюс"
+  }
+ ]
+}
