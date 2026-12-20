@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-20T13:34:16.735131+03:00",
+ "intro": "Всем привет! Ловите порцию отличных новостей из любимого Гродно! 🚴‍♂️",
+ "outro": "Всем отличного настроения и ровных дорог!",
+ "weather": {
+  "temp": 4,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 4,
+  "tmin": 3
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День радостной песни",
+  "Международный день солидарности людей",
+  "Праздник Митры"
+ ],
+ "items": [
+  {
+   "title": "Яркий финал насыщенного дня в Гродно",
+   "summary": "Первый день третьего заседания VII ВНС в Гродно завершился большим праздничным концертом, подарившим горожанам много тепла и улыбок.",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmZObWZ5bkwwc1RYLWhkUHdiOEJTZklQM0h0YmV5MG9JZ2dsRHU3a0F3Sk9IdzhJWlhpWTdCQkt3a3hHc0tHczl2SzZmaHZXMzROZFhob0M1cU14TDNPWEtpQ0dHcmhXZ2FDZTh1ZWd4amhTNkdITjZVR1FZQ0ZVTnNrcURXWUVJM2NudGpWTlgwbk9wam85UWt1RUY3c1lQcEJFdDUtLU5CTUZHNmk0UTU0eERlNTlBNG5mSFdSOHpxTnhSdlFvX2hkTQ?oc=5",
+   "source": "Гродно Плюс"
+  }
+ ]
+}
