@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-21T15:33:45.610498+03:00",
+ "intro": "Всем привет! Ловите свежие и вдохновляющие новости из мира велоспорта и любимого Гродно.",
+ "outro": "Всем отличной недели и попутного ветра!",
+ "weather": {
+  "temp": 8,
+  "desc": "морось",
+  "icon": "rain",
+  "tmax": 8,
+  "tmin": 4
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День горячего шоколада",
+  "День зимнего солнцестояния",
+  "Всемирный день баскетбола",
+  "Всемирный день медитации",
+  "Карачун (Корочун)"
+ ],
+ "items": [
+  {
+   "title": "Новая роль Алены Омелюсик",
+   "summary": "Известная белорусская велосипедистка поделилась планами на будущее и объяснила, почему решила продолжить карьеру в новом амплуа.",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOGpSOWQ5UGhibGlIZHk5VWF3NWduX1IwUnBONkp6dmdtMmNMY1FaTm1TaEQxLVlwVmFoNldBSGNTZ0QwaklOSGtkOEw5TmJkbG1SSG9HSl9CNnBEeDJPOFVCZHZ0bmU3OUJhclY5WnltZkNBTUFoLURKVXdmY2xJbmp6SUdmQ2p0UTdmdmQ2b21IQkQtV0tPYlJmajA4aThqa1d6QnAzaGlnUUtja205aDdfUnpHUzJDTHljMUpVZFdhOGlYWDlsVQ?oc=5",
+   "source": "Sport5.by"
+  },
+  {
+   "title": "Признание в профессиональном пелотоне",
+   "summary": "Наша соотечественница стала спортивным директором знаменитой велокоманды, цвета которой успешно защищала ранее.",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb2Z2bU9meXRfZXFNbUlkeV96a1Q0QTlhRDZmU3ZfQTQ1bi14SDRUaW5GOVBQOVZEaEVNYk4xTkpRVkQ4NXJMNlBXMFhoYnVoTXFfYXVqSkFsaHlpYkRSQlh6Q0lPczZJajJOQXdaSEhCWjlWVmVLVm9FaUdRYnRvalhNbTVzZDIybVhvNmhESktwQVdfbGM0LW5haHhod2ZsdF9HMDdoYkFfNlB5R25JR0NUWkdQenM?oc=5",
+   "source": "Sport5.by"
+  }
+ ]
+}
