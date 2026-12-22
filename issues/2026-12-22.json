@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-22T15:23:33.386540+03:00",
+ "intro": "Всем привет! Ловите свежие и интересные новости из жизни любимого Гродно.",
+ "outro": "Всем отличных поездок и прекрасного настроения!",
+ "weather": {
+  "temp": 5,
+  "desc": "морось",
+  "icon": "rain",
+  "tmax": 7,
+  "tmin": 3
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День гирлянды",
+  "День энергетика",
+  "Международный день бардовской песни"
+ ],
+ "items": [
+  {
+   "title": "Возрождение старинного ремесла",
+   "summary": "В Свислочском районе дали новую жизнь уникальному искусству чернолощеной керамики. Прекрасный повод изучить окрестности на двух колесах!",
+   "url": "https://grodnonews.by/news/kultura/svisloch_chernoloshchenaya_keramika.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Тайны истории Рождества",
+   "summary": "Узнаем, как формировалась традиция празднования Рождества от времен древнего Рима до наших дней. Отличная тема для размышлений в неспешной велопрогулке.",
+   "url": "https://grodnonews.by/news/kultura/pochemu_rozhdestvo_25_dekabrya.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Новый исторический клуб в Гродно",
+   "summary": "В городе появился клуб для тех, кто изучает прошлое и участвует в исторических реконструкциях. Отличная инициатива для любителей активного отдыха и познаний!",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1l2eld2T1lUV29WcGdWTkc0Q1VvRmMzQWtZdEw3YS1mdDJVdU9GQWVXVXNDQk0wRUJNWFQwODl4T1JnOGZkVnkwWkVobHJGaEpCSmF5a2t5cW9TZGQtZXc0UlRWNngtMHlHNUxzRmlfNThmZlJVNjU2cjJxWWwtU0VYVmdVN2tOYTl5V0hNOHNPT1ZZT2Q1cjNYX0hWUG1tbWJEUnBZcng4MDJoT2c?oc=5",
+   "source": "Вечерний Гродно - новости и…"
+  },
+  {
+   "title": "Награды за вклад в культуру",
+   "summary": "В Беларуси назвали лауреатов премий «За духовное возрождение» и специальных премий деятелям культуры. Поздравляем мастеров и вдохновляемся на творчество!",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeE1zYWNYVDJMeEc5SW5hQl81WmxjWk5nR2szTk9NWWx5NUxKNFdjbnpTM2tkWndSOFRJTjBIVWtfWTNOYVdzMko5NmNmTVZ4X3B5bkRTVEozTTl0Wk9jWGpYN3oyOEM1T0dZc09LT1hQMmY2cmJ6ZWY3RlRtbUdmVkc4NnE3UzNkeE4zVW9rRl9lcWQzOFhscXVCcmNrX2FjbVhoWWREVVk2QmFGby1Jd1ZKaVo0aXYyUGV2ZGh4QVdMakF2UVVjWlZBd0xLajdLX1NLaUUwVjU3dkxiMEFR?oc=5",
+   "source": "Гродно Плюс"
+  }
+ ]
+}
