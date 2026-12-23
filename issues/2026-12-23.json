@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-23T14:58:21.224796+03:00",
+ "intro": "Всем привет! Ловите порцию отличных новостей из Гродно и веломира.",
+ "outro": "Всем отличной недели и крутых велопокатушек!",
+ "weather": {
+  "temp": 4,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 5,
+  "tmin": 4
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День снежных ангелов"
+ ],
+ "items": [
+  {
+   "title": "Праздничное настроение в Москве",
+   "summary": "Столица приглашает всех на чудесные рождественские ярмарки и сказочные представления в рамках фестиваля «Путешествие в Рождество».",
+   "url": "https://grodnonews.by/news/kultura/moskva_puteshestvie_v_rozhdestvo.html",
+   "source": "grodnonews.by"
+  },
+  {
+   "title": "Новый статус в BMX-фристайле",
+   "summary": "Международный союз велосипедистов предоставил нейтральный статус чемпиону России Иванову. Желаем спортсмену ярких побед!",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNW15V1pCT29ZQU4zay1KeF9yUU1Nd1dkZWJCT2VGSGREUzlsVUlEUEdzMkpTUDgwMTN1dF95dTBnVHprMHp4S3BBdnAzYVhXam1wWmRBVGlmT1ZoWkRPdnByanNNcTI2bDVJeWI4V0lmVzNaOHo0Um5iSHU0dWVPNU9PNG1KSDBabmFzVEE1WTdQaENyMmZCblFyVC1vRUN0bThFZmRzN2pHZ0ZLTjFxSGZOeDVJMkwxWllyWlY1Unc?oc=5",
+   "source": "Матч ТВ"
+  }
+ ]
+}
