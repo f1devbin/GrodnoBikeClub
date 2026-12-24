@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-24T15:05:33.744336+03:00",
+ "intro": "Всем привет! Ловите порцию отличных новостей для бодрого настроения и вдохновения.",
+ "outro": "Всем ровных дорог и отличного настроения!",
+ "weather": {
+  "temp": 4,
+  "desc": "облачно",
+  "icon": "cloud",
+  "tmax": 5,
+  "tmin": 2
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "День варежки"
+ ],
+ "items": [
+  {
+   "title": "Новый туристический бренд Беларуси",
+   "summary": "В нашей стране официально выбрали победителей конкурса на лучший туристический бренд. Это отличный повод спланировать новые веломаршруты по самым живописным уголкам Беларуси!",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSTZoczE5SVRENlk1TXVaX1dRemtnZUMzNDBZTFVZWWJ4R0dkcWlkcjZBanVxQVNjaVA2aURKQzJlNHdOSHJYV2RGbjVqOEdWRjU0NFBmWkxLSEZOcnZTOUt3ZFU3WWI0NW11RG9DXzE3dlZpWWcxREZobE54MkYzUE95LWpqUEJCYXVUOW5RdDVUUGQ2Umd3dGpIREp4UQ?oc=5",
+   "source": "Вечерний Гродно - новости и…"
+  },
+  {
+   "title": "Звездный переход в велоспорт",
+   "summary": "Известный биатлонист Эмильен Жаклен поделился подробностями своего перехода в велоспорт. Такие вдохновляющие примеры доказывают, что крутить педали любят спортсмены по всему миру!",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFRqOElsV2tSdkxJX2p6Y0RjcmtiampzV29OcmJmQ2F6R3VNd3VkOW4ycHlOeURmUGtrZUJ2QW5pc3hhVllodDVWQmN0QmkzUlZhR05NeTVUeVdWenhRbDFjdENyc1JJMTluTGJHZXI1Z3Z3YWVVZU5MRnhZSFFiVk1JclYwZFVaR2NaR01RcHNjcFhPSVRhcjZTalFkSElXSDEyekt3?oc=5",
+   "source": "Sport5.by"
+  }
+ ]
+}
