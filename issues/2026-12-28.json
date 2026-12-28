@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-28T16:52:25.203253+03:00",
+ "intro": "Всем привет! Ловите порцию отличных новостей из любимого Гродно.",
+ "outro": "Всем отличного настроения и прекрасных поездок!",
+ "weather": {
+  "temp": 4,
+  "desc": "переменная облачность",
+  "icon": "partly",
+  "tmax": 4,
+  "tmin": 2
+ },
+ "rates": {
+  "fiat": [],
+  "crypto": []
+ },
+ "holidays": [
+  "Международный день кино"
+ ],
+ "items": [
+  {
+   "title": "Юбилейное шоу Стаса Михайлова",
+   "summary": "Известный артист готовится порадовать жителей Гродно большой концертной программой с любимыми хитами в рамках юбилейного тура.",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE44Zkt5N3VnV1cwVzNObUFPcTk5LXlwaThxT2hGT29QM0VpT2FxY0dGeWlPdDhWcl8yVDkwa0xGX0Y4Yi15RjR4UWI4VFJIMHFSZzNsVG5wOUVySnFzbXI5SWlIbUJqaVhsSGM1NllLWXdOcGtaVDRBeGUzbVhiWUJnSDFCdmhldk02dzU0Q3R4R1BwWVhRWjNJWUlDSERIblREV05iQ1RpZWtfOXAw?oc=5",
+   "source": "Вороновская газета"
+  }
+ ]
+}
